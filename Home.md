@@ -3,3 +3,4 @@ Bottles is a software designed for elementary OS that allows easy handling of wi
 
 ## FAQ
 - [What is a wineprefix?](https://github.com/mirkobrombin/Bottles/wiki/What-is-a-wineprefix%3F)
+- [Why should I use more wineprefix?](https://github.com/mirkobrombin/Bottles/wiki/Why-should-I-use-more-wineprefix%3F)
