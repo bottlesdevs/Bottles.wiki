@@ -1,4 +1,4 @@
-Wine debugger has several useful abilities, including the ability to generate backtraces, set breakpoints, and even disassemble code. It supports a subset of the gdb commands, especially the most common ones. 
+Wine debugger has several useful abilities, including the ability to generate backtraces, set breakpoints, and even disassemble code. It supports a subset of the gdb commands, especially the most common ones.   
 For instance you can use info proc and info thread and then attach to a given process, which can be very useful for running backtraces on deadlocks.
 
 ## Attach to a process
