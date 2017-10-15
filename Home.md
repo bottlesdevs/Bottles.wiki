@@ -11,3 +11,4 @@ If you are wondering where the application list is, avoid looking for it, the on
 - [Why should I use more wineprefix?](https://github.com/mirkobrombin/Bottles/wiki/Why-should-I-use-more-wineprefix%3F)
 - [Why can't choose the version?](https://github.com/mirkobrombin/Bottles/wiki/Why-can't-choose-the-version%3F)
 - [How to use the debugger?](https://github.com/mirkobrombin/Bottles/wiki/How-to-use-the-debugger%3F)
+- [How do I remove applications from the system menu?](https://github.com/mirkobrombin/Bottles/wiki/How-do-I-remove-applications-from-the-system-menu%3F)
