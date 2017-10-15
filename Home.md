@@ -1,6 +1,10 @@
 # Bottles wiki
 Bottles is an application designed for elementary OS, which helps in managing wineprefix.
 
+I'm sorry to ruin your dreams, but Bottles has nothing to do with PlayOnLinux, these are two different software, which provide different functionalities for different purposes.
+
+If you are wondering where the application list is, avoid looking for it, the only purpose of this software is to facilitate the creation and management of the wineprefix.
+
 ## FAQ
 - [What is a wineprefix?](https://github.com/mirkobrombin/Bottles/wiki/What-is-a-wineprefix%3F)
 - [What is a bottle?](https://github.com/mirkobrombin/Bottles/wiki/What-is-a-bottle%3F)
