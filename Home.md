@@ -13,3 +13,6 @@ If you are wondering where the application list is, avoid looking for it, the on
 - [Why can't choose the version?](https://github.com/mirkobrombin/Bottles/wiki/Why-can't-choose-the-version%3F)
 - [How to use the debugger?](https://github.com/mirkobrombin/Bottles/wiki/How-to-use-the-debugger%3F)
 - [How do I remove applications from the system menu?](https://github.com/mirkobrombin/Bottles/wiki/How-do-I-remove-applications-from-the-system-menu%3F)
+
+## Did you find a bug?
+Have you encountered any problems or want to suggest new features? [Open a Issue!](https://github.com/mirkobrombin/Bottles/issues/new)
