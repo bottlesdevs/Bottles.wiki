@@ -1,4 +1,4 @@
-## What is Bottles?
+# What is Bottles?
 Bottles is an application designed for elementary OS, which helps in managing wineprefix.
 
 ## What is not?
