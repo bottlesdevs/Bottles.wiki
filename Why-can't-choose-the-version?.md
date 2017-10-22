@@ -5,4 +5,4 @@ The **policy** of this software is to offer the **stable Wine version** coming w
 Wine's latest releases, like any other software, contain all the features of previous releases with new ones and resolved bugs and better support.
 
 There is no reason to want to use a previous version of Wine.
-If you need it, you can use PlayOnLinux :laughing: 
+If you need it, you can always use PlayOnLinux :laughing: 
