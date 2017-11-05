@@ -1,5 +1,5 @@
 ## The happy way
-Run bottles through the terminal will give you access to the log of all the operations. 
+Run bottles through the terminal will give you access to the log of all the operations.  
 Close Bottles, open the **terminal** and type `com.github.mirkobrombin.bottles` keep open the terminal and monitor the situation!
 
 ## The hard way (using wine debugger)
