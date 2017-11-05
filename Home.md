@@ -14,5 +14,9 @@ If you are wondering where the application list is, avoid looking for it, the on
 - [How to use the debugger?](https://github.com/mirkobrombin/Bottles/wiki/How-to-use-the-debugger%3F)
 - [How do I remove applications from the system menu?](https://github.com/mirkobrombin/Bottles/wiki/How-do-I-remove-applications-from-the-system-menu%3F)
 
+## Message CODES
+Message CODES, are Bottles Alerts, made available by the user. You can use these CODES to request support or more simply to track events.  
+Browse the [complete CODES list](https://github.com/mirkobrombin/Bottles/wiki/Message-CODES) for more details.
+
 ## Did you find a bug?
 Have you encountered any problems or want to suggest new features? [Open a Issue!](https://github.com/mirkobrombin/Bottles/issues/new)
