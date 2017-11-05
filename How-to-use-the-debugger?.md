@@ -1,3 +1,8 @@
+## The happy way
+Run bottles through the terminal will give you access to the log of all the operations. 
+Close Bottles, open the **terminal** and type `com.github.mirkobrombin.bottles` keep open the terminal and monitor the situation!
+
+## The hard way (using wine debugger)
 Wine debugger has several useful abilities, including the ability to generate backtraces, set breakpoints, and even disassemble code. It supports a subset of the gdb commands, especially the most common ones.   
 For instance you can use info proc and info thread and then attach to a given process, which can be very useful for running backtraces on deadlocks.
 
