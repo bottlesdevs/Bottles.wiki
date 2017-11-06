@@ -13,6 +13,10 @@ If you are wondering where the application list is, avoid looking for it, the on
 - [Why can't choose the version?](https://github.com/mirkobrombin/Bottles/wiki/Why-can't-choose-the-version%3F)
 - [How to use the debugger?](https://github.com/mirkobrombin/Bottles/wiki/How-to-use-the-debugger%3F)
 - [How do I remove applications from the system menu?](https://github.com/mirkobrombin/Bottles/wiki/How-do-I-remove-applications-from-the-system-menu%3F)
+- [How to use the latest Wine version and or Staging?](https://github.com/mirkobrombin/Bottles/wiki/How-to-use-the-latest-Wine-version-and-or-Staging%3F)
+
+## Different Wine versions
+You can install a different version of Wine, through the WineHQ repository. [Read more here](https://github.com/mirkobrombin/Bottles/wiki/How-to-use-the-latest-Wine-version-and-or-Staging%3F).
 
 ## Message CODES
 Message CODES, are Bottles Alerts, made available by the user. You can use these CODES to request support or more simply to track events.  
