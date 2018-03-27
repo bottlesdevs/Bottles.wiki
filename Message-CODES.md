@@ -18,6 +18,6 @@ You can use these **CODES** to request support or more simply to track events.
 - **POL_WITHOUT_CONFIG** Priority: IGNORE  
  The configuration file for the POL wineprefix was not found. As a result, it is ignored.
 - **POL_TO_BOTTLE_DISCLAIMER** Priority: HIGH  
- TThis is displayed during the conversion process of a POL wineprefix in Bottle.  
+ This is displayed during the conversion process of a POL wineprefix in Bottle.  
  Note that Bottles uses the Wine version installed on the system.  
  After the conversion, the programs installed in the bottle may not work properly.The original version of the POL wineprefix will remain intact.
