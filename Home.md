@@ -1,3 +1,5 @@
+> This Wiki is updated for Bottles v1
+
 # What is Bottles?
 Bottles is an application designed for elementary OS, which helps in managing wineprefix.
 
