@@ -1,5 +1,5 @@
-### ! This Wiki is updated for **Bottles v1**
-For Bottles v2 use [this](https://docs.usebottles.com) documentation instead.
+### ! This Wiki is for **Bottles v1**
+For **Bottles v2** use [this](https://docs.usebottles.com) documentation instead.
 
 
 ***
