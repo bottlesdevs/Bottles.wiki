@@ -25,7 +25,7 @@ If your intent is to package Bottles in another format or bring it to a distribu
 | python-markdown | 3.1+       | https://github.com/Python-Markdown/markdown  |
 | patool          | 1.12+      | https://github.com/wummel/patool             |
 | **Libraries**   |            |                                              |
-| gtk3            | latest     | n/a                                          |
+| gtk3            | 3.24+      | n/a                                          |
 | libhandy        | 1.4+       | n/a                                          |
 | **Utilities**   |            |                                              |
 | cabextract      | 1.9.0+     | https://www.cabextract.org.uk                |
