@@ -36,6 +36,6 @@ If your intent is to package Bottles in another format or bring it to a distribu
 | libcaca         | 0.9+       | n/a                                          |
 | EasyTerm        | 0.1.8+     | https://github.com/bottlesdevs/EasyTerm      |
 
-*Version: this is the smallest version that should works.
+*Version: this is the smallest version that should works. \
 *Link: this is the link to the source code or the project, you should refer to you distribution.
 
