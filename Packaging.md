@@ -24,6 +24,9 @@ If your intent is to package Bottles in another format or bring it to a distribu
 | python-idna     | 2.6+       | https://github.com/kjd/idna                  |
 | python-markdown | 3.1+       | https://github.com/Python-Markdown/markdown  |
 | patool          | 1.12+      | https://github.com/wummel/patool             |
+| **Libraries**   |            |                                              |
+| gtk3            | latest     | n/a                                          |
+| libhandy        | 1.4+       | n/a                                          |
 | **Utilities**   |            |                                              |
 | cabextract      | 1.9.0+     | https://www.cabextract.org.uk                |
 | p7zip           | 16.02+     | https://github.com/jinfeihan57/p7zip         |
