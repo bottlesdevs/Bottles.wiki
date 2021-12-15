@@ -1,4 +1,4 @@
-## Users documentation
+## User documentation
 This documentation is only for development purposes, please [go to the user documentation](https://docs.usebottles.com).
 
 ## Developers Wiki
