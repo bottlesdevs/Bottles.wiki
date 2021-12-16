@@ -13,32 +13,33 @@ Read the full documentation [here](https://docs.usebottles.com/getting-started/i
 ### Dependencies
 If your intent is to package Bottles in another format or bring it to a distribution's repositories, read below for the dependencies it needs to work:
 
-| Name            | Version*   | Link*                                        |
-| --------------- | -----------| -------------------------------------------- |
-| **Python**      | 3.9+       | https://github.com/Python                    |
-| PyYAML          | 5.0+       | https://github.com/yaml/pyyaml               |
-| python-requests | 2.25+      | https://github.com/psf/requests              |
-| python-urllib3  | 1.22+      | https://github.com/urllib3/urllib3           |
-| python-chardet  | 3.0+       | https://github.com/chardet/chardet           |
-| python-certifi  | 2019.11.28 | https://github.com/certifi/python-certifi    |
-| python-idna     | 2.6+       | https://github.com/kjd/idna                  |
-| python-markdown | 3.1+       | https://github.com/Python-Markdown/markdown  |
-| patool          | 1.12+      | https://github.com/wummel/patool             |
-| **Libraries**   |            |                                              |
-| gtk3            | 3.24+      | n/a                                          |
-| libhandy        | 1.4+       | n/a                                          |
-| **Utilities**   |            |                                              |
-| cabextract      | 1.9.0+     | https://www.cabextract.org.uk                |
-| p7zip           | 16.02+     | https://github.com/jinfeihan57/p7zip         |
-| xdpyinfo        | latest     | https://github.com/freedesktop/xdpyinfo      |
-| **Optionals**   |            |                                              |
-| gamemode        | 1.6+       | https://github.com/FeralInteractive/gamemode |
-| libpcap         | 1.8+       | n/a                                          |
-| libcapi20       | 3.27+      | n/a                                          |
-| libbsd          | 0.8+       | n/a                                          |
-| libcaca         | 0.9+       | n/a                                          |
-| EasyTerm        | 0.1.8+     | https://github.com/bottlesdevs/EasyTerm      |
-| wine            | 6.2+       | https://www.winehq.org                       |
+| Name            | Version*   | Link*                                        | Usage                    |
+| --------------- | -----------| -------------------------------------------- | -------------------------|
+| **Python**      | 3.9+       | https://github.com/Python                    | Core                     |
+| PyYAML          | 5.0+       | https://github.com/yaml/pyyaml               | Parsing reviews          |
+| python-requests | 2.25+      | https://github.com/psf/requests              | Used by Download manager |
+| python-urllib3  | 1.22+      | https://github.com/urllib3/urllib3           | ^                        |
+| python-chardet  | 3.0+       | https://github.com/chardet/chardet           | ^                        |
+| python-certifi  | 2019.11.28 | https://github.com/certifi/python-certifi    | ^                        |
+| python-idna     | 2.6+       | https://github.com/kjd/idna                  | ^                        |
+| python-markdown | 3.1+       | https://github.com/Python-Markdown/markdown  | Parsing reviews          |
+| patool          | 1.12+      | https://github.com/wummel/patool             | Archive extraction       |
+| **Libraries**   |            |                                              |                          |
+| gtk3            | 3.24+      | n/a                                          | GUI                      |
+| libhandy        | 1.4+       | n/a                                          | ^                        |
+| **Utilities**   |            |                                              |                          |
+| cabextract      | 1.9.0+     | https://www.cabextract.org.uk                | Cabinets extraction      |
+| p7zip           | 16.02+     | https://github.com/jinfeihan57/p7zip         | Needed by patool         |
+| xdpyinfo        | latest     | https://github.com/freedesktop/xdpyinfo      | Needed by XWayland check |
+| **Optionals**   |            |                                              |                          |
+| gamemode        | 1.6+       | https://github.com/FeralInteractive/gamemode | Support gamemode         |
+| libpcap         | 1.8+       | n/a                                          | Runners compatibility    |
+| libcapi20       | 3.27+      | n/a                                          | Runners compatibility    |
+| libbsd          | 0.8+       | n/a                                          | Runners compatibility    |
+| libcaca         | 0.9+       | n/a                                          | Runners compatibility    |
+| EasyTerm        | 0.1.8+     | https://github.com/bottlesdevs/EasyTerm      | Alternative terminal     |
+| wine            | 6.2+       | https://www.winehq.org                       | n/a                      |
+| winbind         | 4.0+       | n/a                                          | Win NT resolver          |
 
 *Version: this is the smallest version that should works. \
 *Link: this is the link to the source code or the project, you should refer to you distribution.
