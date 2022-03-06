@@ -26,7 +26,7 @@ If your intent is to package Bottles in another format or bring it to a distribu
 | patool          | 1.12+      | https://github.com/wummel/patool             | Archive extraction       |
 | **Libraries**   |            |                                              |                          |
 | gtk3            | 3.24+      | n/a                                          | GUI                      |
-| gtksourceview3  | 3.24+      | n/a                                          | Source dialogs           |
+| gtksourceview4  | 3.24+      | n/a                                          | Source dialogs           |
 | libhandy        | 1.4+       | n/a                                          | ^                        |
 | **Utilities**   |            |                                              |                          |
 | cabextract      | 1.9.0+     | https://www.cabextract.org.uk                | Cabinets extraction      |
