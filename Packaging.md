@@ -27,6 +27,7 @@ If your intent is to package Bottles in another format or bring it to a distribu
 | **Libraries**   |            |                                              |                          |
 | gtk3            | 3.24+      | n/a                                          | GUI                      |
 | gtksourceview4  | 3.24+      | n/a                                          | Source dialogs           |
+| webkit2         | 4.0        | n/a                                          | Web dialogs              |
 | libhandy        | 1.4+       | n/a                                          | ^                        |
 | **Utilities**   |            |                                              |                          |
 | cabextract      | 1.9.0+     | https://www.cabextract.org.uk                | Cabinets extraction      |
