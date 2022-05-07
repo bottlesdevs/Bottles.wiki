@@ -34,6 +34,7 @@ If your intent is to package Bottles in another format or bring it to a distribu
 | p7zip           | 16.02+     | https://github.com/jinfeihan57/p7zip         | Needed by patool         |
 | xdpyinfo        | latest     | https://github.com/freedesktop/xdpyinfo      | Needed by XWayland check |
 | **Optionals**   |            |                                              |                          |
+| icoextract      | latest     | https://github.com/jlu5/icoextract           | Needed for desktop entry |
 | gamemode        | 1.6+       | https://github.com/FeralInteractive/gamemode | Support gamemode         |
 | gamescope       | 3.10+      | https://github.com/Plagman/gamescopee        | Support gamescope        |
 | libpcap         | 1.8+       | n/a                                          | Runners compatibility    |
