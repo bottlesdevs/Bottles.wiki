@@ -49,5 +49,5 @@ If your intent is to package Bottles in another format or bring it to a distribu
 | winbind         | 4.0+       | n/a                                          | Win NT resolver          |
 
 [1] Version: this is the smallest version that should works. \
-[2] Link: this is the link to the source code or the project, you should refer to you distribution.
+[2] Link: this is the link to the source code or the project, you should refer to you distribution. \
 [3] This is the only version tested
