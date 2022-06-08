@@ -13,7 +13,7 @@ Read the full documentation [here](https://docs.usebottles.com/getting-started/i
 ### Dependencies
 If your intent is to package Bottles in another format or bring it to a distribution's repositories, read below for the dependencies it needs to work:
 
-| Name            | Version*   | Link*                                        | Usage                    |
+| Name            | Version[1] | Link[2]                                      | Usage                    |
 | --------------- | -----------| -------------------------------------------- | -------------------------|
 | **Python**      | 3.9+       | https://github.com/Python                    | Core                     |
 | PyYAML          | 5.0+       | https://github.com/yaml/pyyaml               | Parsing reviews          |
@@ -23,7 +23,8 @@ If your intent is to package Bottles in another format or bring it to a distribu
 | python-certifi  | 2019.11.28 | https://github.com/certifi/python-certifi    | ^                        |
 | python-idna     | 2.6+       | https://github.com/kjd/idna                  | ^                        |
 | python-markdown | 3.1+       | https://github.com/Python-Markdown/markdown  | Parsing reviews          |
-| patool          | 1.12+      | https://github.com/wummel/patool             | Archive extraction       |
+| python-pefile   | 2021.9.3[3]| https://github.com/psf/requests              | Icon extraction          |
+| patool          | 1.12+      | https://github.com/erocarrera/pefile         | Archive extraction       |
 | **Libraries**   |            |                                              |                          |
 | gtk3            | 3.24+      | n/a                                          | GUI                      |
 | gtksourceview4  | 3.24+      | n/a                                          | Source dialogs           |
@@ -33,8 +34,8 @@ If your intent is to package Bottles in another format or bring it to a distribu
 | cabextract      | 1.9.0+     | https://www.cabextract.org.uk                | Cabinets extraction      |
 | p7zip           | 16.02+     | https://github.com/jinfeihan57/p7zip         | Needed by patool         |
 | xdpyinfo        | latest     | https://github.com/freedesktop/xdpyinfo      | Needed by XWayland check |
-| **Optionals**   |            |                                              |                          |
 | icoextract      | latest     | https://github.com/jlu5/icoextract           | Needed for desktop entry |
+| **Optionals**   |            |                                              |                          |
 | gamemode        | 1.6+       | https://github.com/FeralInteractive/gamemode | Support gamemode         |
 | gamescope       | 3.10+      | https://github.com/Plagman/gamescopee        | Support gamescope        |
 | libpcap         | 1.8+       | n/a                                          | Runners compatibility    |
@@ -47,6 +48,6 @@ If your intent is to package Bottles in another format or bring it to a distribu
 | wine            | 6.2+       | https://www.winehq.org                       | n/a                      |
 | winbind         | 4.0+       | n/a                                          | Win NT resolver          |
 
-*Version: this is the smallest version that should works. \
-*Link: this is the link to the source code or the project, you should refer to you distribution.
-
+[1] Version: this is the smallest version that should works. \
+[2] Link: this is the link to the source code or the project, you should refer to you distribution.
+[3] This is the only version tested
