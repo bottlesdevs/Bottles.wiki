@@ -26,10 +26,9 @@ If your intent is to package Bottles in another format or bring it to a distribu
 | python-pefile   | 2021.9.3[3]| https://github.com/psf/requests              | Icon extraction          |
 | patool          | 1.12+      | https://github.com/erocarrera/pefile         | Archive extraction       |
 | **Libraries**   |            |                                              |                          |
-| gtk3            | 3.24+      | n/a                                          | GUI                      |
-| gtksourceview4  | 3.24+      | n/a                                          | Source dialogs           |
-| webkit2         | 4.0        | n/a                                          | Web dialogs              |
-| libhandy        | 1.4+       | n/a                                          | ^                        |
+| gtk4            |            | n/a                                          | GUI                      |
+| gtksourceview5  |            | n/a                                          | Source dialogs           |
+| libadwaita      | 1.2+       | n/a                                          | ^                        |
 | **Utilities**   |            |                                              |                          |
 | cabextract      | 1.9.0+     | https://www.cabextract.org.uk                | Cabinets extraction      |
 | p7zip           | 16.02+     | https://github.com/jinfeihan57/p7zip         | Needed by patool         |
