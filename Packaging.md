@@ -48,6 +48,14 @@ If your intent is to package Bottles in another format or bring it to a distribu
 | wine            | 6.2+       | https://www.winehq.org                       | n/a                      |
 | winbind         | 4.0+       | n/a                                          | Win NT resolver          |
 
+
+#### Needed since 2022.7.14
+
+| Name            | Version[1] | Link[2]                                      | Usage                    |
+| --------------- | -----------| -------------------------------------------- | -------------------------|
+| **orjson**      | 3+         | https://github.com/ijl/orjson                | Core                     |
+| **FVS**         | 0.1+       | https://github.com/mirkobrombin/FVS          | Core                     |
+
 [1] Version: this is the smallest version that should works. \
 [2] Link: this is the link to the source code or the project, you should refer to you distribution. \
 [3] This is the only version tested
