@@ -24,6 +24,7 @@ If your intent is to package Bottles in another format or bring it to a distribu
 | python-idna     | 2.6+       | https://github.com/kjd/idna                  | ^                        |
 | python-markdown | 3.1+       | https://github.com/Python-Markdown/markdown  | Parsing reviews          |
 | python-pefile   | 2021.9.3[3]| https://github.com/psf/requests              | Icon extraction          |
+| python-pillow   | - | https://github.com/python-pillow/Pillow              | -          |
 | patool          | 1.12+      | https://github.com/erocarrera/pefile         | Archive extraction       |
 | **Libraries**   |            |                                              |                          |
 | gtk4            |            | n/a                                          | GUI                      |
