@@ -55,7 +55,7 @@ If your intent is to package Bottles in another format or bring it to a distribu
 | Name            | Version[1] | Link[2]                                      | Usage                    |
 | --------------- | -----------| -------------------------------------------- | -------------------------|
 | **orjson**      | 3+         | https://github.com/ijl/orjson                | Core                     |
-| **FVS**         | 0.1+       | https://github.com/mirkobrombin/FVS          | Core                     |
+| **FVS**         | 0.3.4+       | https://github.com/mirkobrombin/FVS          | Core                     |
 
 [1] Version: this is the smallest version that should works. \
 [2] Link: this is the link to the source code or the project, you should refer to you distribution. \
