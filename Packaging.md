@@ -10,6 +10,9 @@ Read the full documentation [here](https://docs.usebottles.com/getting-started/i
 ## Unofficial packages
 [Here](https://forums.usebottles.com/d/6-list-of-unofficial-packages) you can find the updated list of unofficial Bottles packages.
 
+### !!! READ HERE FIRST !!!
+If your package is based on our git repository and is ahead of the current release, please compile Bottles with the `-Ddevel=true` option to add development decoration to the window. See an example in our [Flatpak manifest](https://github.com/bottlesdevs/Bottles/blob/master/com.usebottles.bottles.dev.yml).
+
 ### Dependencies
 If your intent is to package Bottles in another format or bring it to a distribution's repositories, read below for the dependencies it needs to work:
 
