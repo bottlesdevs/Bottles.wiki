@@ -2,8 +2,6 @@
 
 Bottles is officially distributed and supported in the following formats:
 * Flatpak https://flathub.org/apps/details/com.usebottles.bottles
-* AppImage https://github.com/bottlesdevs/Bottles/releases
-* AUR https://aur.archlinux.org/packages/bottles/
 
 Read the full documentation [here](https://docs.usebottles.com/getting-started/installation).
 
