@@ -25,7 +25,7 @@ If your intent is to package Bottles in another format or bring it to a distribu
 | python-idna     | 2.6+       | https://github.com/kjd/idna                  | ^                        |
 | python-markdown | 3.1+       | https://github.com/Python-Markdown/markdown  | Parsing reviews          |
 | python-pefile   | 2021.9.3[3]| https://github.com/psf/requests              | Icon extraction          |
-| python-pillow   | - | https://github.com/python-pillow/Pillow              | -          |
+| python-pillow   |            | https://github.com/python-pillow/Pillow      | Colors in Library mode   |
 | patool          | 1.12+      | https://github.com/erocarrera/pefile         | Archive extraction       |
 | **Libraries**   |            |                                              |                          |
 | gtk4            |            | n/a                                          | GUI                      |
@@ -37,17 +37,17 @@ If your intent is to package Bottles in another format or bring it to a distribu
 | xdpyinfo        | latest     | https://github.com/freedesktop/xdpyinfo      | Needed by XWayland check |
 | icoextract      | latest     | https://github.com/jlu5/icoextract           | Needed for desktop entry |
 | ImageMagick     |            | https://github.com/jlu5/icoextract           | Needed for desktop entry |
-| **Optionals**   |            | https://github.com/ImageMagick/ImageMagick   | Needed for desktop entry |
+| **Optional**    |            |                                              |                          |
 | gamemode        | 1.6+       | https://github.com/FeralInteractive/gamemode | Support gamemode         |
 | gamescope       | 3.10+      | https://github.com/Plagman/gamescopee        | Support gamescope        |
-| libpcap         | 1.8+       | n/a                                          | Runners compatibility    |
-| libcapi20       | 3.27+      | n/a                                          | Runners compatibility    |
+| vmtouch         |            | n/a                                          | Support vmtouch          |
+| LatencyFleX     |            | n/a                                          | Support LatencyFleX      |
 | libusb          |            | n/a                                          | Runners compatibility    |
 | faudio          |            | n/a                                          | Runners compatibility    |
 | vkd3d           |            | n/a                                          | Runners compatibility    |
 | openldap        |            | n/a                                          | Runners compatibility    |
 | EasyTerm        | 0.1.8+     | https://github.com/bottlesdevs/EasyTerm      | Alternative terminal     |
-| wine            | 6.2+       | https://www.winehq.org                       | n/a                      |
+| wine            | 6.2+       | https://www.winehq.org                       | To use the sys-wine      |
 | winbind         | 4.0+       | n/a                                          | Win NT resolver          |
 
 
@@ -56,7 +56,16 @@ If your intent is to package Bottles in another format or bring it to a distribu
 | Name            | Version[1] | Link[2]                                      | Usage                    |
 | --------------- | -----------| -------------------------------------------- | -------------------------|
 | **orjson**      | 3+         | https://github.com/ijl/orjson                | Core                     |
-| **FVS**         | 0.3.4+       | https://github.com/mirkobrombin/FVS          | Core                     |
+| **FVS**         | 0.3.4+     | https://github.com/mirkobrombin/FVS          | Core                     |
+| **Optional**    |            |                                              |                          |
+| **libyaml**     |            | https://github.com/yaml/libyaml              | For better PyYAML perfor.|
+
+
+#### Needed since 2022.9.28
+
+| Name                  | Version[1] | Link[2]                                              | Usage                    |
+| --------------------- | -----------| ---------------------------------------------------- | -------------------------|
+| **blueprint-compiler**|            | https://gitlab.gnome.org/jwestman/blueprint-compiler | Core                     |
 
 [1] Version: this is the smallest version that should works. \
 [2] Link: this is the link to the source code or the project, you should refer to you distribution. \
