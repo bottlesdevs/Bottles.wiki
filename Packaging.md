@@ -50,6 +50,7 @@ If your intent is to package Bottles in another format or bring it to a distribu
 | wine            | 6.2+       | https://www.winehq.org                       | To use the sys-wine      |
 | winbind         | 4.0+       | n/a                                          | Win NT resolver          |
 | ffmpeg | | | |
+| vkbasalt-cli    | 3.0+       | https://gitlab.com/TheEvilSkeleton/vkbasalt-cli | Support vkBasalt |
 
 
 #### Needed since 2022.7.28
