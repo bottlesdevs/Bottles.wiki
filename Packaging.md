@@ -37,6 +37,7 @@ If your intent is to package Bottles in another format or bring it to a distribu
 | xdpyinfo        | latest     | https://github.com/freedesktop/xdpyinfo      | Needed by XWayland check |
 | icoextract      | latest     | https://github.com/jlu5/icoextract           | Needed for desktop entry |
 | ImageMagick     |            | https://github.com/jlu5/icoextract           | Needed for desktop entry |
+| vkbasalt-cli    | 3.0+       | https://gitlab.com/TheEvilSkeleton/vkbasalt-cli | Support vkBasalt |
 | **Optional**    |            |                                              |                          |
 | gamemode        | 1.6+       | https://github.com/FeralInteractive/gamemode | Support gamemode         |
 | gamescope       | 3.10+      | https://github.com/Plagman/gamescopee        | Support gamescope        |
@@ -50,7 +51,6 @@ If your intent is to package Bottles in another format or bring it to a distribu
 | wine            | 6.2+       | https://www.winehq.org                       | To use the sys-wine      |
 | winbind         | 4.0+       | n/a                                          | Win NT resolver          |
 | ffmpeg | | | |
-| vkbasalt-cli    | 3.0+       | https://gitlab.com/TheEvilSkeleton/vkbasalt-cli | Support vkBasalt |
 
 
 #### Needed since 2022.7.28
