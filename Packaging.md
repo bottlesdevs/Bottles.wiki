@@ -18,6 +18,7 @@ If your intent is to package Bottles in another format or bring it to a distribu
 | --------------- | -----------| -------------------------------------------- | -------------------------|
 | **Python**      | 3.9+       | https://github.com/Python                    | Core                     |
 | PyYAML          | 5.0+       | https://github.com/yaml/pyyaml               | Parsing reviews          |
+| PycURL          | REL_7_45_1 | https://github.com/pycurl/pycurl             | Used by the Repo manager |
 | python-requests | 2.25+      | https://github.com/psf/requests              | Used by Download manager |
 | python-urllib3  | 1.22+      | https://github.com/urllib3/urllib3           | ^                        |
 | python-chardet  | 3.0+       | https://github.com/chardet/chardet           | ^                        |
