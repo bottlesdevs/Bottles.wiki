@@ -9,7 +9,7 @@ Read the full documentation [here](https://docs.usebottles.com/getting-started/i
 [Here](https://forums.usebottles.com/d/6-list-of-unofficial-packages) you can find the updated list of unofficial Bottles packages.
 
 ### !!! READ HERE FIRST !!!
-If your package is based on our git repository and is ahead of the current release, please compile Bottles with the `-Ddevel=true` option to add development decoration to the window. See an example in our [Flatpak manifest](https://github.com/bottlesdevs/Bottles/blob/master/com.usebottles.bottles.dev.yml).
+If your package is based on our git repository and is ahead of the current release, please compile Bottles with the `-Ddevel=true` option to add development decoration to the window. See an example in our [Flatpak manifest](https://github.com/bottlesdevs/Bottles/blob/main/com.usebottles.bottles.yml).
 
 ### Dependencies
 If your intent is to package Bottles in another format or bring it to a distribution's repositories, read below for the dependencies it needs to work:
@@ -18,7 +18,7 @@ If your intent is to package Bottles in another format or bring it to a distribu
 | -          | --------------- | -----------| -------------------------------------------- | -------------------------|
 | -          | **Python**      | 3.9+       | https://github.com/Python                    | Core                     |
 | -          | PyYAML          | 5.0+       | https://github.com/yaml/pyyaml               | Parsing reviews          |
-| git/50.3/51 | pathvalidate    | 2.5.2+        | https://github.com/thombashi/pathvalidate | Bottles naming |
+| git/50.3/51| pathvalidate    | 2.5.2+     | https://github.com/thombashi/pathvalidate    | Bottles naming           |
 | 2022.12.14 | PycURL          | REL_7_45_1 | https://github.com/pycurl/pycurl             | Used by the Repo manager |
 | 2022.7.28  | **orjson**      | 3+         | https://github.com/ijl/orjson                | Core                     |
 | 2022.7.28  | **FVS**         | 0.3.4+     | https://github.com/mirkobrombin/FVS          | Core                     |
