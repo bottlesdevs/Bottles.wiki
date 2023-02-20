@@ -18,7 +18,7 @@ If your intent is to package Bottles in another format or bring it to a distribu
 | -          | --------------- | -----------| -------------------------------------------- | -------------------------|
 | -          | **Python**      | 3.9+       | https://github.com/Python                    | Core                     |
 | -          | PyYAML          | 5.0+       | https://github.com/yaml/pyyaml               | Parsing reviews          |
-| git/50.3/51| pathvalidate    | 2.5.2+     | https://github.com/thombashi/pathvalidate    | Bottles naming           |
+| 51.0       | pathvalidate    | 2.5.2+     | https://github.com/thombashi/pathvalidate    | Bottles naming           |
 | 2022.12.14 | PycURL          | REL_7_45_1 | https://github.com/pycurl/pycurl             | Used by the Repo manager |
 | 2022.7.28  | **orjson**      | 3+         | https://github.com/ijl/orjson                | Core                     |
 | 2022.7.28  | **FVS**         | 0.3.4+     | https://github.com/mirkobrombin/FVS          | Core                     |
