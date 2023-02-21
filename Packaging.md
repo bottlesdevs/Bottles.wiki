@@ -23,7 +23,7 @@ If your intent is to package Bottles in another format or bring it to a distribu
 | 2022.7.28  | **orjson**      | 3+         | https://github.com/ijl/orjson                | Core                     |
 | 2022.7.28  | **FVS**         | 0.3.4+     | https://github.com/mirkobrombin/FVS          | Core                     |
 | 2022.7.28  | **libyaml**     |            | https://github.com/yaml/libyaml              | For better PyYAML perfor.|
-| 202.9.28   | **blueprint-compiler**|            | https://gitlab.gnome.org/jwestman/blueprint-compiler | Core                     |
+| 2022.9.28   | **blueprint-compiler**|            | https://gitlab.gnome.org/jwestman/blueprint-compiler | Core                     |
 | -          | python-requests | 2.25+      | https://github.com/psf/requests              | Used by Download manager |
 | -          | python-urllib3  | 1.22+      | https://github.com/urllib3/urllib3           | ^                        |
 | -          | python-chardet  | 3.0+       | https://github.com/chardet/chardet           | ^                        |
@@ -31,7 +31,7 @@ If your intent is to package Bottles in another format or bring it to a distribu
 | -          | python-idna     | 2.6+       | https://github.com/kjd/idna                  | ^                        |
 | -          | python-markdown | 3.1+       | https://github.com/Python-Markdown/markdown  | Parsing reviews          |
 | -          | python-pefile   | 2021.9.3[3]| https://github.com/psf/requests              | Icon extraction          |
-| -          | python-pillow   |            | https://github.com/python-pillow/Pillow      | Colors in Library mode   |
+| Up until 51.0 | python-pillow   |            | https://github.com/python-pillow/Pillow      | Colors in Library mode   |
 | -          | patool          | 1.12+      | https://github.com/erocarrera/pefile         | Archive extraction       |
 | **Libraries**   | -          |            |                                              |                          |
 | -          | gtk4            |            | n/a                                          | GUI                      |
